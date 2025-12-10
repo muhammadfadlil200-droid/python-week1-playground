@@ -1,8 +1,13 @@
-def sapa_pengguna(nama):
-    """
-    Fungsi untuk menyapa user dengan ramah.
-    """
-    pesan = "Halo " + nama + ", selamat belajar Git!"
-    return pesan
+"""
+Project: AI Python Playground (Week 1)
+Author: [Muhammad Fadlil]
+Date: 12 Desember 2025
+"""
+from games import game
+from tools.welcome import welcome_message
 
-print(sapa_pengguna("Fadlil"))
+def main_menu():
+    welcome_message()
+    game.start()
+if __name__ == "__main__":
+    main_menu()
